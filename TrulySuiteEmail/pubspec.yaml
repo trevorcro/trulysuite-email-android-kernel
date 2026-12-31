@@ -22,6 +22,9 @@ dependencies:
   # The Permissions card atop Email accounts (2026-12-31).
   truly_permissions:
     path: ../packages/truly_permissions
+  # Files and words shared from other apps (2026-12-31).
+  truly_share_receive:
+    path: ../packages/truly_share_receive
   # The optional Truly Suite account: sign in or up, and the email settings
   # kept in it (2026-12-23).
   truly_account:
