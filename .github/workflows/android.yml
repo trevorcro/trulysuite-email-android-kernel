@@ -81,8 +81,8 @@ on:
         description: Play tracks for the bundle (comma separated; empty = no bundle upload)
         required: false
         type: string
-        # Empty, or an empty list sent by android_github_build.ps1 -Tracks ''
-        # turns into the default and is uploaded (2026-12-31).
+        # Stays empty: GitHub puts the default in for an empty value, so with
+        # tracks here -Tracks '' uploaded to all of them (2026-12-31).
         default: ''
       publish:
         description: Publish the APK on trulysuite.com (false sends it private)
